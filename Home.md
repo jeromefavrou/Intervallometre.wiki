@@ -13,6 +13,8 @@ Welcome to the Intervallometre wiki!
 * [arg] --upgrade //met a jour les libs
 * [arg] -o
 * [arg] --old-apn  //force l'utilisation des methodes gphoto2 pour ancien_apn
+* [arg] -f
+* [arg] --download-and-remove  //suprime les capture de l'apn apres telechargement
 -------------------------------
        Format Sequence
 -------------------------------
