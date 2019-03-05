@@ -2,7 +2,7 @@ Welcome to the Intervallometre wiki!
 -------------------------------
        arguments possible
 -------------------------------
-./EOS_Astro [arg]
+./EOS_Astro [arg]<br/>
 [arg] -h
 [arg] --help //renvoie les commandes possible ainsi que les caracteristiques de pogramation apn
 [arg] -d
