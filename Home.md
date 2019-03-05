@@ -17,7 +17,7 @@ Welcome to the Intervallometre wiki!
 [arg] --old-apn  //force l'utilisation des methodes gphoto2 pour ancien_apn<br/><br/>
 [arg] -d<br/>
 [arg] --no-delete  //empeche la supression des fichiers apres prise<br/><br/>
-[arg] -f<br/><br/>
+[arg] -f<br/>
 [arg] --no-download  //empeche le telechargement des fichiers apres prise<br/><br/>
 [arg] -t<br/>
 [arg] --tcp-client  //permet la d'envoyer les instruction par protoc tcp-ip<br/>
